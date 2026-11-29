@@ -2347,13 +2347,13 @@ stored_eqn(Dedekind_eta)
 
 Skewes_number_Dirichlet=calc_Skewes_number(g1_Dirichlet,=<calc_Ricci_soliton(g1_Dirichlet,20)=>)=>
 Skewes_number_Dirichlet=(
-infoLost[r ] 1354362988.4356909:
-infoLost[r ] 1.4987720265442672e+31:
-2.910767542093904e+39
+infoLost[r ] 1354404490.9624605+O(5e-6):
+infoLost[r ] 1.4997251929030169e+31+O(4e+17):
+2.912560439936582e+39
 )
 
-g1_Dirichlet=6.0209285
-g1_Dirichlet=6.0209285
+g1_Dirichlet=6.02094890
+g1_Dirichlet=6.0209489
 
 Skewes_number_Riemann=calc_Skewes_number(g1_Riemann,=<calc_Ricci_soliton(g1_Riemann,20)=>)=>
 Skewes_number_Riemann=(
@@ -3048,7 +3048,7 @@ stored_eqn(eval_Chern_number)
 
 deSitter0123_Hubble_tension1=[(a)=<{calc_H(a[0],ratio_H)=>,calc_H(a[1],ratio_H)=>,calc_H(a[2],ratio_H)=>,calc_H(a[3],ratio_H)=>}](=<deSitter0123_Hubble_tension0[][2])=>
 deSitter0123_Hubble_tension1=(
-infoLost[ri] 1.082925609514272-2.540892263344202e-19i:
+infoLost[ri] 1.082925609514272-2.5408922633442014e-19i:
 infoLost[ri] 0.9173051375050394-2.9792639818203943e-19i+O(7e-3+3e-21i):
 infoLost[ri] 0.9073042523830523-2.9934456772838035e-19i:
 infoLost[ri] 0.9065880246893603-2.978289564091756e-19i
@@ -3667,4 +3667,4 @@ center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&
 --------------------------------
 --------------------------------
 
-online-simulator.github.io.7.544.752.33.202 @ Thu Oct 01 2026 11:44:16 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+online-simulator.github.io.7.546.761.33.205 @ Mon Nov 30 2026 08:54:27 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36

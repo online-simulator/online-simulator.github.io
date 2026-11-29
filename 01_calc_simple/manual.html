@@ -1227,9 +1227,11 @@ Skewes -> 3.1250109326136923e+217（Gauss次元で理想solitonのSkewes数）
 <br>
 ln(Skewes) -> 500.80040296132654[nats]
 <br>
-Chebyshev=exp(d_Gauss*6.0209285**2);
+g1_Dirichlet=6.0209<span class="clear">4890</span>;　<span class="clear">Ver.2.927.182</span>以降、訂正
 <br>
-Chebyshev -> 2.9107675420938626e+39（L関数のChebyshev偏りの反転attractor）
+Chebyshev=exp(d_Gauss*g1_Dirichlet**2);
+<br>
+Chebyshev -> 2.91<span class="clear">25604399366235</span>e+39（L関数のChebyshev偏りの反転attractor）
 <br>
 ln(Chebyshev) -> 90.8692354333423[nats]
 <br>
@@ -57273,7 +57275,7 @@ calc_Skewes_number(gn,t1)=&lt;exp(d_Gauss*gn*t1);
 <br>
 Skewes_number_Riemann=calc_Skewes_number(g1_Riemann,=&lt;calc_Ricci_soliton(g1_Riemann,20)=&gt;)=&gt;;
 <br>
-g1_Dirichlet=6.0209285;
+g1_Dirichlet=6.02094890;
 <br>
 Skewes_number_Dirichlet=calc_Skewes_number(g1_Dirichlet,=&lt;calc_Ricci_soliton(g1_Dirichlet,20)=&gt;)=&gt;;
 <br>
