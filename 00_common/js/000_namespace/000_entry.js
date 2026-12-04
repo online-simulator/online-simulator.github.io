@@ -5,7 +5,7 @@
 // ECMAScript6
 const My_entry = {
   // major update . minor update . minor change . fatal bug-fix . minor bug-fix
-  VERSION: "online-simulator.github.io.7.546.762.33.205",
+  VERSION: "online-simulator.github.io.7.546.762.33.206",
   // major update. minor update/change. fatal/minor bug-fix
   Ver: {
     // inner
@@ -14,7 +14,7 @@ const My_entry = {
     calc: "2.927.182",
     fluid: "1.62.2",
     cell: "0.14.4",
-    wave: "2.127.28",
+    wave: "2.127.29",
     pen: "1.93.13",
     else: "0.85.9"
   },
