@@ -58223,7 +58223,7 @@ m_Dirac_eV=Ep_eV*(delta_g/(2*pi))*alpha_SPP**n;
 <br>
 m_Neutrino_upper_limit=m_Dirac_eV**2/m_Majorana_eV;
 <br>
-m_Neutrino_final_eV(g)=&lt;m_Neutrino_upper_limit*(alpha_SVP/alpha_SPP)**g;
+m_Neutrino_final_eV(g)=&lt;m_Neutrino_upper_limit*(alpha_SVP/alpha_SPP)**(4-g);
 <br>
 m_Neutrino_final_eV(1)=&gt;;
 <br>
@@ -58249,9 +58249,9 @@ m_nu2_real_world_eV=m_Neutrino_real_world_eV(2)=&gt;;
 <br>
 m_nu3_real_world_eV=m_Neutrino_real_world_eV(3)=&gt;;
 <br>
-dm_nu13_eV2=m_nu1_real_world_eV**2-m_nu3_real_world_eV**2;
+dm_nu31_eV2=m_nu3_real_world_eV**2-m_nu1_real_world_eV**2;
 <br>
-dm_nu_real_world_eV2=dm_nu13_eV2*V_macro_scale;
+dm_nu_real_world_eV2=dm_nu31_eV2*V_macro_scale;
 <br>
 X_gravity_platform=alpha_SPP**symmetry_SVP_Klein*delta_g**sqrt(S_spacetime);
 <br>

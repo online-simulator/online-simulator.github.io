@@ -809,32 +809,32 @@ X_gravity_real_world=infoLost[r ] 1.5418630740067446e-40
 X_gravity_platform=alpha_SPP**symmetry_SVP_Klein*delta_g**sqrt(S_spacetime)
 X_gravity_platform=infoLost[r ] 1.0170793728696407e-44
 
-dm_nu_real_world_eV2=dm_nu13_eV2*V_macro_scale
+dm_nu_real_world_eV2=dm_nu31_eV2*V_macro_scale
 dm_nu_real_world_eV2=infoLost[r ] 0.003537805541461212
 
-dm_nu13_eV2=m_nu1_real_world_eV**2-m_nu3_real_world_eV**2
-dm_nu13_eV2=infoLost[r ] 0.000003537805541461212
+dm_nu31_eV2=m_nu3_real_world_eV**2-m_nu1_real_world_eV**2
+dm_nu31_eV2=infoLost[r ] 0.000003537805541461212
 
 m_nu3_real_world_eV=m_Neutrino_real_world_eV(3)=>
-m_nu3_real_world_eV=infoLost[r ] 0.002669750737911979
+m_nu3_real_world_eV=infoLost[r ] 0.0032657885026502816
 
 m_nu2_real_world_eV=m_Neutrino_real_world_eV(2)=>
 m_nu2_real_world_eV=infoLost[r ] 0.0029527684069047895
 
 m_nu1_real_world_eV=m_Neutrino_real_world_eV(1)=>
-m_nu1_real_world_eV=infoLost[r ] 0.0032657885026502816
+m_nu1_real_world_eV=infoLost[r ] 0.002669750737911979
 
 m_Neutrino_real_world_eV(g)=<delta_g*E_bit_eV*ratio_noise_Neutrino(g)=>*total_channels*V_macro_scale
 stored_eqn(m_Neutrino_real_world_eV)
 
 ratio_noise_Neutrino(3)=>
-infoLost[r ] 6.385382559332958e-7
+infoLost[r ] 7.810957274461752e-7
 
 ratio_noise_Neutrino(2)=>
 infoLost[r ] 7.062290729787537e-7
 
 ratio_noise_Neutrino(1)=>
-infoLost[r ] 7.810957274461752e-7
+infoLost[r ] 6.385382559332958e-7
 
 ratio_noise_Neutrino(g)=<m_Neutrino_final_eV(g)=>/Ep_eV
 stored_eqn(ratio_noise_Neutrino)
@@ -843,15 +843,15 @@ E_bit_eV=1.0
 E_bit_eV=1
 
 m_Neutrino_final_eV(3)=>
-infoLost[r ] 7.795850533921379e+21
+infoLost[r ] 9.536320631180922e+21
 
 m_Neutrino_final_eV(2)=>
 infoLost[r ] 8.622281037187159e+21
 
 m_Neutrino_final_eV(1)=>
-infoLost[r ] 9.536320631180922e+21
+infoLost[r ] 7.795850533921379e+21
 
-m_Neutrino_final_eV(g)=<m_Neutrino_upper_limit*(alpha_SVP/alpha_SPP)**g
+m_Neutrino_final_eV(g)=<m_Neutrino_upper_limit*(alpha_SVP/alpha_SPP)**(4-g)
 stored_eqn(m_Neutrino_final_eV)
 
 m_Neutrino_upper_limit=m_Dirac_eV**2/m_Majorana_eV
@@ -3667,4 +3667,4 @@ center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&
 --------------------------------
 --------------------------------
 
-online-simulator.github.io.7.546.761.33.205 @ Mon Nov 30 2026 08:47:54 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+online-simulator.github.io.7.546.765.33.207 @ Thu Dec 31 2026 22:20:33 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
